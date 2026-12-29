@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">sincopyright</string>
+    <string name="notif_channel_name">Reproducción Hi-Res</string>
+    <string name="notif_channel_desc">Controles de reproducción en segundo plano para sincopyright</string>
+    <string name="action_play">Reproducir</string>
+    <string name="action_pause">Pausar</string>
+    <string name="action_next">Siguiente</string>
+    <string name="action_prev">Anterior</string>
+    <string name="action_stop">Detener</string>
+    <string name="nav_library">Biblioteca</string>
+    <string name="nav_player">Reproductor</string>
+    <string name="nav_eq">Ecualizador</string>
+    <string name="nav_bluetooth">Bluetooth</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "sincopyright",
+  "description": "Reproductor de música de máxima calidad Hi-Res para Bluetooth (LDAC, aptX HD, LHDC) con ecualizador hardware, telemetría de audio real y suite de calibración acústica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
